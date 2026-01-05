@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+:root {
+    --bg-color: #fff7ea;
+    --text-color: #333;
+}
+
+.dark-mode {
+    --bg-color: #1d1d1d;
+    --text-color: #f3f3f3;
+}
+
+header {
+    background: #ffcf6a;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.dark-toggle {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: none;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.img-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #ffcf6a;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
